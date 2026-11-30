@@ -1,16 +1,16 @@
 # Tugas Mandiri Array dan Function - 4416
 
-## 📌 Identitas
+##  Identitas
 - **Nama:**ARZYYANSYAH
 - **Kelas:** XI RPL 2
 - **NIS:**4416
 
-## 📝 Deskripsi Singkat
+##  Deskripsi Singkat
 Program ini berisi dua aplikasi sederhana menggunakan integrasi Array dan Function dengan JavaScript:
 1. Sistem Inventaris Laboratorium Komputer
 2. Pengolahan Nilai Praktik Siswa
 
-## 📂 Daftar Fungsi
+##  Daftar Fungsi
 
 ### soal-01-inventaris-lab.js
 | Fungsi | Kegunaan |
